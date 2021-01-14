@@ -5,7 +5,8 @@ https://caddyserver.com/docs/install
 
 #配置
 在caddy目录新建Caddyfile文件，内容如下
-` www.xiaoyiai.xyz
+`
+www.xiaoyiai.xyz
 {
 
     root * ./fakesite/blog.piasy.com
