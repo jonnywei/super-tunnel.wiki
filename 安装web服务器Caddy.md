@@ -5,13 +5,15 @@ https://caddyserver.com/docs/install
 
 #配置
 在caddy目录新建Caddyfile文件，内容如下
-`www.你的域名`
-`{`
+` www.xiaoyiai.xyz
+{
 
-    `root * ./fakesite/`
-    `file_server`
-    `reverse_proxy /xxxxx 127.0.0.1:9999 `
-`}`
+    root * ./fakesite/blog.piasy.com
+    file_server
+    reverse_proxy /tunnel2/go_tunnel 127.0.0.1:9999
+
+}
+`
 #启动
 `./caddy start`
 
